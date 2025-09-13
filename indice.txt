@@ -1,3 +1,4 @@
  cap 1:introduccion a git 
  cap 2: flujo de trabajo basico 
 cap 3: repositorios remotos 
+cap 4: buenas practicas
